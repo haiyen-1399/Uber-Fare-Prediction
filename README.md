@@ -6,7 +6,7 @@ This project focuses on building and comparing machine learning models to accura
 
 ## 📝 Project Overview
 
-The objective was to solve a **regression problem** by predicting the `fare_amount` using historical trip data. The approach involved extensive feature engineering to transform raw trip data (pickup/dropoff coordinates and timestamps) into meaningful predictors.
+The objective was to predict the `fare_amount` using historical trip data. The approach involved extensive feature engineering to transform raw trip data (pickup/dropoff coordinates and timestamps) into meaningful predictors.
 
 ### Key Highlights & Insights
 * **Data Preparation:** The initial dataset of approximately 200,000 trips underwent cleaning.
