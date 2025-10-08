@@ -42,7 +42,6 @@ Multiple regression models were tested, including Linear Regression, Decision Tr
 
 To further enhance the model's accuracy, robustness, and utility, the following steps are planned:
 
-* **Validate & check residuals:** Use cross-validation and analyze prediction errors.
 * **Enhance features:** Refine distance, time, holiday, and zone features; consider interactions between the features.
 * **Hyperparameter tuning:** Optimize `max_depth`, `learning_rate`, `n_estimators`, etc.
 * **Try alternative models:** Explore LightGBM or CatBoost; optionally ensemble models.
